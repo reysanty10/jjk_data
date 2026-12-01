@@ -1,4 +1,4 @@
-# ⛩️ Códice Jujutsu — Compendio del Sistema de Hechicería
+# ⛩️ Jujutsu — Sistema de Hechicería ⛩️
 
 Aplicación web estática diseñada como una enciclopedia técnica sobre el sistema de poder de **Jujutsu Kaisen**, enfocada en los fundamentos de la energía maldita, técnicas rituales, expansiones de dominio y votos vinculantes.
 
