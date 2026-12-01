@@ -49,7 +49,7 @@
       "tipo": "Técnica Innata",
       "usuarios": ["Ryomen Sukuna", "Yuji Itadori (Despertar)"],
       "resumen": "Cortes invisibles y manipulación térmica.",
-      "explicacion": "Proyecta cortes invisibles: 'Desmantelar' (corte estándar a distancia) y 'Cortar' (corte que se ajusta a la resistencia del objetivo). También permite abrir 'Fuga' (Horno), una flecha de llamas con poder explosivo masivo. En manos de Itadori, los cortes se manifiestan mediante líneas de tijera sobre las superficies."
+      "explicacion": "Proyecta cortes invisibles: 'Desmantelar' (corte estándar a distancia) y 'Partir' (corte que se ajusta a la resistencia del objetivo). También permite abrir 'Fuga' (Horno), una flecha de llamas con poder explosivo masivo. En manos de Itadori, los cortes se manifiestan mediante líneas de tijera sobre las superficies."
     },
     {
       "nombre": "Técnica de las Diez Sombras",
@@ -320,4 +320,19 @@
       "nombre": "Voto del Corte que Parte el Mundo",
       "categoria": "Voto Vinculante de Combate",
       "ejemplos": "Ryomen Sukuna",
-      "explicacion": "Para lanzar por primera vez sin señales previas el corte capaz de atravesar el Infinito de Gojo, Sukuna se impuso un voto permanente: a partir de ese momento, cada vez
+      "explicacion": "Para lanzar por primera vez sin señales previas el corte capaz de atravesar el Infinito de Gojo, Sukuna se impuso un voto permanente: a partir de ese momento, cada vez que quiera usar ese corte debe realizar un sello de manos, recitar cánticos y señalar la trayectoria con su mano."
+    },
+    {
+      "nombre": "Voto de 'Enchain' (Encadenar)",
+      "categoria": "Voto Vinculante entre Dos Personas",
+      "ejemplos": "Ryomen Sukuna y Yuji Itadori",
+      "explicacion": "Acuerdo pactado entre ambos donde Sukuna podía tomar el control del cuerpo de Yuji durante un minuto al pronunciar la palabra 'Enchain', bajo la estricta condición de no matar ni herir a nadie durante ese tiempo y de que Yuji olvidaría el acuerdo."
+    },
+    {
+      "nombre": "Bird Strike (Golpe de Pájaro)",
+      "categoria": "Voto Vinculante Impuesto",
+      "ejemplos": "Mei Mei",
+      "explicacion": "Obliga a un cuervo controlado por su técnica a realizar un ataque suicida. Al sacrificar la vida del animal, se elimina el límite natural de energía maldita del cuervo, convirtiéndolo en un proyectil letal."
+    }
+  ]
+}
