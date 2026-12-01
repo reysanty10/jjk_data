@@ -1,0 +1,126 @@
+{
+  
+  
+  "fundamentos": [
+    {
+      "titulo": "Energía Maldita (Juryoku)",
+      "subtitulo": "La fuente de todo poder",
+      "descripcion": "Nace de las emociones negativas humanas (miedo, ira, arrepentimiento). Los hechiceros entrenan para contener y canalizar este flujo en lugar de desperdiciarlo, permitiéndoles reforzar su cuerpo y activar técnicas."
+    },
+    {
+      "titulo": "Destello Negro (Kokusen)",
+      "subtitulo": "Distorsión espacial de impacto",
+      "descripcion": "Fenómeno que ocurre cuando la energía maldita se aplica dentro de una millonésima de segundo tras un golpe físico. Distorsiona el espacio, multiplica la potencia del golpe exponencialmente y deja al usuario en un estado de máxima concentración."
+    },
+    {
+      "titulo": "Técnica Maldita Inversa (Hanten Jutsushiki)",
+      "subtitulo": "Generación de energía positiva",
+      "descripcion": "Proceso avanzado en el que se multiplica energía maldita negativa contra sí misma para producir energía positiva. Es indispensable para curar heridas humanas, regenerar extremidades y destruir maldiciones instantáneamente."
+    },
+    {
+      "titulo": "Amplificación y Dominio Simple",
+      "subtitulo": "Contramedidas de barrera",
+      "descripcion": "Técnicas defensivas que envuelven al usuario en un aura o barrera reducida para neutralizar el efecto de golpe garantizado de una Expansión de Dominio o anular técnicas rituales al contacto."
+    }
+  ],
+
+
+
+
+  "tecnicasRituales": [
+    {
+      "nombre": "Ilimitado (Mukagen)",
+      "tipo": "Técnica Innata Heredada (Clan Gojo)",
+      "usuarios": ["Satoru Gojo"],
+      "resumen": "Manipulación absoluta del espacio a nivel atómico.",
+      "explicacion": "Trae el concepto matemático del 'Infinito' a la realidad. Su estado base ralentiza cualquier objeto que se acerque hasta detenerlo. Se divide en Azul (atracción mediante espacio negativo), Rojo (repulsión mediante técnica inversa) y Púrpura (colisión de ambos que genera masa imaginaria destructiva)."
+    },
+    {
+      "nombre": "Santuario (Mizushi)",
+      "tipo": "Técnica Innata",
+      "usuarios": ["Ryomen Sukuna", "Yuji Itadori (Despertar)"],
+      "resumen": "Cortes invisibles y manipulación térmica.",
+      "explicacion": "Permite proyectar dos tipos de cortes: 'Desmantelar' (corte estándar a distancia) y 'Partir' (corte que se adapta automáticamente a la resistencia y nivel de energía maldita del objetivo). También permite abrir 'Fuga', una flecha de fuego de altísimo poder destructivo."
+    },
+    {
+      "nombre": "Técnica de las Diez Sombras",
+      "tipo": "Técnica Innata Heredada (Clan Zenin)",
+      "usuarios": ["Megumi Fushiguro", "Ryomen Sukuna (en cuerpo de Megumi)"],
+      "resumen": "Invocación de shikigamis y manipulación de sombras.",
+      "explicacion": "Usa las sombras como medio para invocar hasta diez criaturas (shikigamis) tras derrotarlas en un ritual de exorcismo. Permite almacenar objetos dentro de la sombra del usuario y fusionar shikigamis destruidos para heredar su poder."
+    },
+    {
+      "nombre": "Manipulación de Maldiciones",
+      "tipo": "Técnica Innata",
+      "usuarios": ["Suguru Geto", "Kenjaku"],
+      "resumen": "Absorción y control absoluto de espíritus malditos.",
+      "explicacion": "Permite absorber maldiciones derrotadas comprimidas en esferas negras para invocarlas posteriormente bajo total obediencia. Mediante 'Uzumaki', el usuario puede fusionar miles de maldiciones en un único ataque concentrado y extraer las técnicas de maldiciones de Grado Especial."
+    },
+    {
+      "nombre": "Mutación Libre (Mui Tenpen)",
+      "tipo": "Técnica Innata",
+      "usuarios": ["Mahito"],
+      "resumen": "Alteración directa de la forma del alma.",
+      "explicacion": "Al tocar a un objetivo, el usuario puede remodelar la estructura de su alma, provocando que el cuerpo físico se deforme violentamente para adaptarse a ella. También permite al usuario curarse o cambiar su propia anatomía a voluntad."
+    }
+  ],
+
+
+
+
+
+  "dominios": [
+    {
+      "nombre": "Vacío Inconmensurable (Muryōkūsho)",
+      "usuario": "Satoru Gojo",
+      "tipoBarrera": "Barrera Cerrada",
+      "efecto": "Sobrecarga sensorial infinita.",
+      "explicacion": "Transporta al objetivo al interior del Ilimitado, obligando a su cerebro a procesar información infinita de manera continua sobre cada estímulo. El objetivo queda completamente paralizado hasta sufrir daño cerebral irreversible."
+    },
+    {
+      "nombre": "Santuario Malévolo (Fukuma Mizushi)",
+      "usuario": "Ryomen Sukuna",
+      "tipoBarrera": "Barrera Abierta (Sin cierre)",
+      "efecto": "Lluvia incesante de cortes en un radio de hasta 200 metros.",
+      "explicacion": "Al no encerrar al enemigo en una barrera, se crea un voto vinculante que permite una vía de escape a cambio de ampliar drásticamente el alcance. Todo lo que posee energía maldita es atacado con 'Partir' y todo objeto inanimado con 'Desmantelar'."
+    },
+    {
+      "nombre": "Auto-Encarnación de la Perfección",
+      "usuario": "Mahito",
+      "tipoBarrera": "Barrera Cerrada",
+      "efecto": "Contacto directo garantizado con el alma.",
+      "explicacion": "Crea un espacio lleno de manos entrelazadas donde el usuario está conectado automáticamente con las almas de todos los presentes, permitiéndole usar Mutación Libre sin necesidad de tocar físicamente al enemigo."
+    },
+    {
+      "nombre": "Apuesta Mortal (Zatsuon)",
+      "usuario": "Kinji Hakari",
+      "tipoBarrera": "Barrera Cerrada (No letal)",
+      "efecto": "Juego de probabilidades (Pachinko) con premio de energía infinita.",
+      "explicacion": "Al no tener un ataque letal garantizado, su activación es extremadamente rápida. Obliga al rival a conocer las reglas del juego; si Hakari consigue un 'Jackpot', obtiene energía maldita infinita durante 4 minutos y 11 segundos, activando la Técnica Inversa de forma automática."
+    }
+  ],
+
+
+
+
+  "ataduras": [
+    {
+      "nombre": "Restricción Celestial (Ten'yo Jubaku)",
+      "categoria": "Atadura de Nacimiento",
+      "ejemplos": "Toji Fushiguro, Maki Zenin, Kokichi Muta (Mechamaru)",
+      "explicacion": "Limitaciones impuestas sobre el cuerpo al nacer a cambio de capacidades sobrehumanas. En el caso de Toji y Maki, se elimina por completo la energía maldita a cambio de fuerza, velocidad y sentidos sobrehumanos. En el caso de Mechamaru, un cuerpo frágil y doloroso le otorgó un alcance de energía maldita que cubre todo Japón."
+    },
+    {
+      "nombre": "Voto Vinculante (Shibari)",
+      "categoria": "Contrato de Energía Maldita",
+      "ejemplos": "Revelar la propia técnica, 'Horas Extra' de Nanami",
+      "explicacion": "Acuerdos creados con uno mismo o con otros mediante energía maldita. Al imponerse una desventaja voluntaria (como explicar cómo funciona tu técnica al enemigo o limitar tu poder en cierto horario), el flujo y potencia de la energía maldita aumentan considerablemente. Romper un voto con otro conlleva consecuencias impredecibles."
+    },
+    {
+      "nombre": "Voto de Barrera Abierta",
+      "categoria": "Voto Vinculante de Dominio",
+      "ejemplos": "Ryomen Sukuna, Kenjaku",
+      "explicacion": "Consiste en manifestar una Expansión de Dominio sin cerrar la barrera externa. Al otorgar al oponente la posibilidad física de huir fuera del área, la energía maldita multiplica el radio efectivo del dominio hasta un máximo de 200 metros."
+    }
+  ]
+}

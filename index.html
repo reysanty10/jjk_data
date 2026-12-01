@@ -3,72 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enciclopedia Jujutsu Kaisen | Archivos de Hechicería</title>
+    <title>Jjk Poder y Técnicas</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
 </head>
 <body>
-    <!-- Encabezado y Navegación -->
     <header class="header">
         <div class="container header-content">
-            <h1 class="logo">JJK <span class="accent">ARCHIVES</span></h1>
+            <h1 class="logo"><span class="accent">JUJUTSU</span></h1>
             <nav class="nav" aria-label="Navegación principal">
-                <a href="#personajes">Personajes</a>
-                <a href="#conceptos">Sistema de Poder</a>
+                <a href="#fundamentos">Fundamentos</a>
+                <a href="#tecnicas">Técnicas</a>
+                <a href="#dominios">Dominios</a>
+                <a href="#ataduras">Ataduras y Votos</a>
             </nav>
         </div>
     </header>
 
-    <!-- Sección Principal -->
     <main class="container">
-        <!-- Hero / Introducción -->
+        <!-- Introducción y Buscador Global -->
         <section class="hero">
-            <h2>Base de Datos de Hechicería Jujutsu</h2>
-            <p>Explora los registros oficiales de hechiceros, maldiciones, técnicas rituales innatas y expansiones de dominio.</p>
+            <h2>Compendio del Sistema de Hechicería</h2>
+            <p>Archivo técnico sobre las leyes de la energía maldita, técnicas rituales, expansiones de dominio y restricciones.</p>
+            
+            <div class="search-wrapper">
+                <input type="search" id="globalSearch" placeholder="Buscar técnica, dominio, usuario o concepto..." aria-label="Buscar en el códice">
+            </div>
         </section>
 
-        <!-- Controles de Búsqueda y Filtrado -->
-        <section id="personajes" class="characters-section">
-            <div class="controls">
-                <input type="search" id="searchInput" placeholder="Buscar personaje o técnica..." aria-label="Buscar personaje">
-                <div class="filter-buttons" role="group" aria-label="Filtrar por grado">
-                    <button class="filter-btn active" data-filter="todos">Todos</button>
-                    <button class="filter-btn" data-filter="Grado Especial">Grado Especial</button>
-                    <button class="filter-btn" data-filter="Primer Grado">Primer Grado</button>
-                    <button class="filter-btn" data-filter="Maldición">Maldiciones</button>
-                </div>
+        <!-- 1. Fundamentos de la Hechicería (Primero de todo) -->
+        <section id="fundamentos" class="section">
+            <div class="section-header">
+                <span class="section-tag">01 // BASES</span>
+                <h2>Fundamentos de la Hechicería</h2>
             </div>
-
-            <!-- Contenedor dinámico para las tarjetas -->
-            <div id="charactersGrid" class="grid"></div>
+            <div id="fundamentosGrid" class="grid grid-2"></div>
         </section>
 
-        <!-- Sección de Explicaciones y Lore -->
-        <section id="conceptos" class="lore-section">
-            <h2>Fundamentos de la Hechicería</h2>
-            <div class="lore-grid">
-                <article class="lore-card">
-                    <h3>Energía Maldita (Juryoku)</h3>
-                    <p>Nace de las emociones negativas humanas como el miedo, la ira y la tristeza. Los hechiceros aprenden a controlar su flujo para reforzar sus cuerpos y alimentar sus técnicas.</p>
-                </article>
-                <article class="lore-card">
-                    <h3>Técnica Ritual (Jutsushiki)</h3>
-                    <p>Habilidades únicas grabadas en el cuerpo del hechicero desde su nacimiento (técnicas innatas). Funcionan como electrodomésticos que usan la energía maldita como electricidad.</p>
-                </article>
-                <article class="lore-card">
-                    <h3>Expansión de Dominio (Ryōiki Tenkai)</h3>
-                    <p>La cúspide de la hechicería. Consiste en manifestar el dominio innato en la realidad mediante una barrera infundida con una técnica ritual, garantizando que los ataques acierten.</p>
-                </article>
-                <article class="lore-card">
-                    <h3>Técnica Inversa (Hanten Jutsushiki)</h3>
-                    <p>Proceso complejo donde se multiplica energía maldita negativa contra sí misma para generar energía positiva, capaz de regenerar carne humana y destruir maldiciones.</p>
-                </article>
+        <!-- 2. Técnicas Rituales -->
+        <section id="tecnicas" class="section">
+            <div class="section-header">
+                <span class="section-tag">02 // JUTSUSHIKI</span>
+                <h2>Técnicas Rituales</h2>
             </div>
+            <div id="tecnicasGrid" class="grid grid-3"></div>
+        </section>
+
+        <!-- 3. Extensiones de Dominio -->
+        <section id="dominios" class="section">
+            <div class="section-header">
+                <span class="section-tag">03 // RYŌIKI TENKAI</span>
+                <h2>Extensiones de Dominio</h2>
+            </div>
+            <div id="dominiosGrid" class="grid grid-2"></div>
+        </section>
+
+        <!-- 4. Ataduras y Votos Vinculantes -->
+        <section id="ataduras" class="section">
+            <div class="section-header">
+                <span class="section-tag">04 // CONTRATOS Y RESTRICCIONES</span>
+                <h2>Ataduras y Votos Vinculantes</h2>
+            </div>
+            <div id="atadurasGrid" class="grid grid-3"></div>
         </section>
     </main>
 
-    <!-- Modal nativo HTML5 para ver detalles completos -->
-    <dialog id="characterModal" class="modal">
+    <!-- Modal para lectura detallada -->
+    <dialog id="detailModal" class="modal">
         <div class="modal-content">
             <button id="closeModal" class="close-btn" aria-label="Cerrar ventana">&times;</button>
             <div id="modalBody"></div>
@@ -77,7 +78,7 @@
 
     <footer class="footer">
         <div class="container">
-            <p>Proyecto Enciclopedia Jujutsu Kaisen &copy; 2026 - Creado con HTML, CSS y JS puro.</p>
+            <p>Códice Jujutsu Kaisen &copy; 2026 — Base de datos impulsada por JSON</p>
         </div>
     </footer>
 </body>
