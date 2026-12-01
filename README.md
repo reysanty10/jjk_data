@@ -4,7 +4,7 @@ Aplicación web estática diseñada como una enciclopedia técnica sobre el sist
 
 ---
 
-## 📋 Características
+## Características
 
 * **Fundamentos de la Hechicería:** Explicaciones detalladas sobre *Juryoku* (Energía Maldita), *Kokusen* (Destello Negro), Técnica Maldita Inversa y técnicas anti-dominio.
 * **Catálogo de Técnicas Rituales:** Registro de técnicas innatas, heredadas y de espíritus malditos junto con sus portadores conocidos.
@@ -15,7 +15,7 @@ Aplicación web estática diseñada como una enciclopedia técnica sobre el sist
 
 ---
 
-## 🗂️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 /
@@ -28,7 +28,7 @@ Aplicación web estática diseñada como una enciclopedia técnica sobre el sist
 
 ---
 
-## 🚀 Cómo ejecutarlo en local
+## Cómo ejecutarlo en local
 
 Dado que el proyecto utiliza `fetch()` para cargar `data.json`, los navegadores bloquean la lectura si abres `index.html` directamente desde el explorador de archivos (`file://`) por políticas de seguridad (**CORS**).
 
@@ -51,7 +51,7 @@ Para ejecutarlo correctamente en tu computadora:
 
 ---
 
-## 🌐 Despliegue en GitHub Pages
+## Despliegue en GitHub Pages
 
 1. Sube todos los archivos (`index.html`, `styles.css`, `app.js`, `data.json`) a la raíz de tu repositorio en GitHub.
 2. Ve a **Settings** → **Pages**.
@@ -60,7 +60,7 @@ Para ejecutarlo correctamente en tu computadora:
 
 ---
 
-## 🛠️ Cómo agregar más contenido
+## Cómo agregar más contenido
 
 Para añadir nuevas técnicas, dominios o votos vinculantes, edita únicamente el archivo `data.json` respetando la estructura de cada arreglo:
 
@@ -76,6 +76,6 @@ Para añadir nuevas técnicas, dominios o votos vinculantes, edita únicamente e
 
 ---
 
-## 📄 Créditos y Aviso Legal
+## Créditos y Aviso Legal
 
 Proyecto creado con **HTML5, CSS3 y JavaScript puro (Vanilla JS)** con fines educativos y de práctica de desarrollo web. *Jujutsu Kaisen* y todos sus conceptos pertenecen a **Gege Akutami** y **Shueisha**.
