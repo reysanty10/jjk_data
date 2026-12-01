@@ -80,7 +80,7 @@
       "explicacion": "Permite alterar la composición, temperatura y forma de la sangre. Incluye técnicas como 'Escama Roja Fluida' (dopaje físico aumentando el pulso cardíaco), 'Sangre Perforante' (disparo supersónico a presión) y 'Supernova' (esferas de sangre comprimida que estallan en metralla)."
     },
     {
-      "nombre": "Mutación Libre (Mui Tenpen)",
+      "nombre": "Mutación Pasiva (Mui Tenpen)",
       "tipo": "Técnica Innata (Maldición)",
       "usuarios": ["Mahito"],
       "resumen": "Alteración directa de la forma del alma.",
@@ -205,7 +205,7 @@
       "usuario": "Ryomen Sukuna",
       "tipoBarrera": "Barrera Abierta (Sin cierre)",
       "efecto": "Lluvia incesante de cortes en un radio de hasta 200 metros.",
-      "explicacion": "Al no encerrar al enemigo en una barrera, se crea un voto vinculante que otorga una vía de escape a cambio de ampliar el radio hasta 200 metros. Todo lo que posee energía maldita es atacado con 'Partir' y todo objeto inanimado con 'Desmantelar', preparando el terreno para 'Fuga'."
+      "explicacion": "Al no encerrar al enemigo en una barrera, se crea un voto vinculante que otorga una vía de escape a cambio de ampliar el radio hasta 200 metros. Todo lo que posee energía maldita es atacado con 'Cortar' y todo objeto inanimado con 'Desmantelar', preparando el terreno para 'Fuga'."
     },
     {
       "nombre": "Jardín de Sombras Quimera (Kangō An'eitei)",
